@@ -311,8 +311,8 @@ attributes of a :class:`MinCovDet` robust covariance estimator object.
 
 .. rubric:: References
 
-.. [3] P. J. Rousseeuw. Least median of squares regression.
-       J. Am Stat Ass, 79:871, 1984.
+.. [3] https://scikit-learn.org/stable/auto_examples/covariance/plot_robust_covariance.html
+
 .. [4] A Fast Algorithm for the Minimum Covariance Determinant Estimator,
        1999, American Statistical Association and the American Society
        for Quality, TECHNOMETRICS.
